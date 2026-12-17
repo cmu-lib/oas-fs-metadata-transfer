@@ -45,7 +45,8 @@ class Command(BaseCommand):
                 already_here_count+=1
                 if already_here_count>10: #if ten in a row are already saved. then we can probalby stop checking.
                     print('we got enough')
-                    exit()
+                    return 
+                    # exit()
                 continue
             elif article['type'] == "p2":
                 self.stdout.write('it is p2.')
